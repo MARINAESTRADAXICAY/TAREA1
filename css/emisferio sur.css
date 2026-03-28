@@ -1,0 +1,74 @@
+
+body{
+    background: url(../imagenes/FLOR.avif);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+a{
+    font-size: 25px;
+    text-decoration: none;
+    margin: 15px;
+    color: rgba(12, 243, 243, 0.788);
+    background: #75c9e7;
+    padding: 10px;
+    display: inline-block;
+    font-family: 'Arial';
+    box-shadow:0px 5px 0px #3083a1;
+
+}
+
+a:hover {
+
+    box-shadow: 0px 2px 0px #70457a;
+    background: #c5257d;
+    color: rgb(28, 201, 157);
+}
+a:active {
+    box-shadow: none;
+    background: #7db9cf;
+    color: rgb(220, 245, 244);
+
+}
+
+div{
+    width: 50%;
+    height: 85px;
+    background-color: #76acc0;
+    margin: 40px;
+    padding: 20px;
+    border: 10px inset #020708 ;
+}
+
+
+h1{
+    color: rgba(148, 29, 29, 0.699);
+    font-size: 45px;
+    font-family:'Times New Roman';
+    text-align: center;
+}
+h2{
+    color: rgba(0, 255, 255, 0.74) ;
+    font-size: 35px;
+    font-family: 'Arial';
+    text-align: left;
+}
+h3 {
+    color: rgb(0, 174, 255) ;
+    font-size: 25px;
+    font-family: ' Arial';
+    text-align: left;
+}
+p{
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    font-family:'Gill Sans';
+    text-align: justify;
+}
+img{
+    
+    margin: 10px 20px ;
+    border-radius: 50px ;
+    border: 10px inset #2D7F9C ;
+}
